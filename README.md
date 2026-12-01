@@ -330,6 +330,26 @@ A multilingual FastAPI document assistant that imports PDF, TXT, and DOCX files,
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
+## Commercial licensing & services
+
+My eligible original software projects are available under **GNU AGPL v3.0 only**, with separately negotiated commercial terms available on request:
+
+- [AgencyFlow](https://github.com/yasser-dev-code/AgencyFlow)
+- [ClientFlow](https://github.com/yasser-dev-code/ClientFlow)
+- [DataPilot](https://github.com/yasser-dev-code/DataPilot)
+- [DocuMind](https://github.com/yasser-dev-code/DocuMind)
+- [RankPilot SEO Auditor](https://github.com/yasser-dev-code/rankpilot-seo-auditor)
+- [Small Business Website CMS](https://github.com/yasser-dev-code/small-business-website-cms)
+- [TalentAI](https://github.com/yasser-dev-code/TalentAI)
+
+Commercial use under the AGPL is welcome when its obligations are met. For business and enterprise integrations, proprietary integrations, closed-source modifications, redistribution, white-label products, custom development, deployment, maintenance or technical support, contact me to discuss a separate written agreement. An inquiry does not grant rights, and third-party components remain under their own licenses.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/yasser-oussahel-b31127447/"><img src="https://img.shields.io/badge/Discuss_commercial_terms-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Discuss commercial licensing and services on LinkedIn" /></a>
+</p>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
 ## Let’s build something useful
 
 I am open to **junior software development roles**, **pre-employment internships**, and collaborative projects where I can learn, contribute, and build dependable software with real-world value.

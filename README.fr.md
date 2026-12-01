@@ -332,6 +332,26 @@ Un assistant documentaire FastAPI multilingue qui importe des fichiers PDF, TXT 
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
+## Licences commerciales & services
+
+Mes projets logiciels originaux éligibles sont disponibles sous **GNU AGPL v3.0 uniquement**, avec la possibilité de négocier séparément des conditions commerciales sur demande :
+
+- [AgencyFlow](https://github.com/yasser-dev-code/AgencyFlow)
+- [ClientFlow](https://github.com/yasser-dev-code/ClientFlow)
+- [DataPilot](https://github.com/yasser-dev-code/DataPilot)
+- [DocuMind](https://github.com/yasser-dev-code/DocuMind)
+- [RankPilot SEO Auditor](https://github.com/yasser-dev-code/rankpilot-seo-auditor)
+- [Small Business Website CMS](https://github.com/yasser-dev-code/small-business-website-cms)
+- [TalentAI](https://github.com/yasser-dev-code/TalentAI)
+
+L’usage commercial sous AGPL est bienvenu lorsque ses obligations sont respectées. Pour les intégrations d’entreprise, une intégration propriétaire, des modifications fermées, une redistribution, une offre en marque blanche, un développement sur mesure, un déploiement, de la maintenance ou du support technique, contactez-moi afin de discuter d’un accord écrit distinct. Une demande ne confère aucun droit et les composants tiers restent soumis à leurs propres licences.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/yasser-oussahel-b31127447/"><img src="https://img.shields.io/badge/Discuter_des_conditions_commerciales-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Discuter des licences commerciales et des services sur LinkedIn" /></a>
+</p>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
 ## Construisons quelque chose d’utile
 
 Je suis ouvert aux **postes de développeur logiciel junior**, aux **stages de pré-embauche** et aux projets collaboratifs où je pourrai apprendre, contribuer et créer des logiciels fiables à forte valeur pratique.
